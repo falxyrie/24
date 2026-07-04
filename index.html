@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maafkan Aku</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+    animation:fade 1.2s;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#1e3c72;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+#jawaban{
+    margin-top:30px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🤍 Maafkan Aku</h1>
+
+<p>
+Aku sadar mungkin aku telah melakukan kesalahan yang membuatmu kecewa atau terluka.
+Aku tidak bisa mengubah apa yang sudah terjadi,
+tetapi aku benar-benar menyesal dan ingin memperbaikinya.
+
+Terima kasih telah meluangkan waktu membaca pesan ini.
+Semoga kamu bisa membuka hati untuk memaafkanku.
+</p>
+
+<button onclick="maaf()">Klik Jika Kamu Bersedia Memaafkanku 🤍</button>
+
+<div id="jawaban"></div>
+
+</div>
+
+<script>
+function maaf(){
+document.getElementById("jawaban").innerHTML =
+"❤️ Terima kasih... Semoga hubungan kita menjadi lebih baik lagi. ❤️";
+}
+</script>
+
+</body>
+</html>
